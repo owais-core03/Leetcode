@@ -25,6 +25,7 @@ LeetCode DSA Solutions
 | [0016-3sum-closest](https://github.com/owais-core03/Leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/owais-core03/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/owais-core03/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0344-reverse-string](https://github.com/owais-core03/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/owais-core03/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -65,4 +66,8 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/owais-core03/Leetcode/tree/main/0037-sudoku-solver/) | Hard |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0344-reverse-string](https://github.com/owais-core03/Leetcode/tree/main/0344-reverse-string/) | Easy |
 <!---LeetCode Topics End-->
