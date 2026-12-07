@@ -46,6 +46,7 @@ LeetCode DSA Solutions
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/owais-core03/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/owais-core03/Leetcode/tree/main/0007-reverse-integer/) | Medium |
+| [0009-palindrome-number](https://github.com/owais-core03/Leetcode/tree/main/0009-palindrome-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
