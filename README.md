@@ -43,6 +43,7 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/owais-core03/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/owais-core03/Leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,6 +55,7 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/owais-core03/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/owais-core03/Leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
