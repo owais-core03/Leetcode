@@ -19,6 +19,7 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/owais-core03/Leetcode/tree/main/0001-two-sum/) | Easy |
+| [0012-integer-to-roman](https://github.com/owais-core03/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/owais-core03/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0037-sudoku-solver](https://github.com/owais-core03/Leetcode/tree/main/0037-sudoku-solver/) | Hard |
 ## Two Pointers
@@ -53,6 +54,7 @@ LeetCode DSA Solutions
 | [0002-add-two-numbers](https://github.com/owais-core03/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/owais-core03/Leetcode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/owais-core03/Leetcode/tree/main/0009-palindrome-number/) | Easy |
+| [0012-integer-to-roman](https://github.com/owais-core03/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/owais-core03/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [3360-stone-removal-game](https://github.com/owais-core03/Leetcode/tree/main/3360-stone-removal-game/) | Easy |
 ## Recursion
@@ -79,6 +81,7 @@ LeetCode DSA Solutions
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/owais-core03/Leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/owais-core03/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/owais-core03/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/owais-core03/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
