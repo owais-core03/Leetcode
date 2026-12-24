@@ -68,6 +68,7 @@ LeetCode DSA Solutions
 | [0013-roman-to-integer](https://github.com/owais-core03/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/owais-core03/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/owais-core03/Leetcode/tree/main/0069-sqrtx/) | Easy |
+| [0070-climbing-stairs](https://github.com/owais-core03/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [3360-stone-removal-game](https://github.com/owais-core03/Leetcode/tree/main/3360-stone-removal-game/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -155,4 +156,12 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/owais-core03/Leetcode/tree/main/0069-sqrtx/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/owais-core03/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/owais-core03/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
