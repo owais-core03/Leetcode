@@ -34,6 +34,7 @@ LeetCode DSA Solutions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/owais-core03/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/owais-core03/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0088-merge-sorted-array](https://github.com/owais-core03/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
+| [0125-valid-palindrome](https://github.com/owais-core03/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/owais-core03/Leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/owais-core03/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0344-reverse-string](https://github.com/owais-core03/Leetcode/tree/main/0344-reverse-string/) | Easy |
@@ -101,6 +102,7 @@ LeetCode DSA Solutions
 | [0014-longest-common-prefix](https://github.com/owais-core03/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/owais-core03/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/owais-core03/Leetcode/tree/main/0058-length-of-last-word/) | Easy |
+| [0125-valid-palindrome](https://github.com/owais-core03/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/owais-core03/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/owais-core03/Leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## Trie
