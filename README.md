@@ -15,6 +15,7 @@ LeetCode DSA Solutions
 | [0037-sudoku-solver](https://github.com/owais-core03/Leetcode/tree/main/0037-sudoku-solver/) | Hard |
 | [0066-plus-one](https://github.com/owais-core03/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/owais-core03/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/owais-core03/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0136-single-number](https://github.com/owais-core03/Leetcode/tree/main/0136-single-number/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/owais-core03/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/owais-core03/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -132,6 +133,7 @@ LeetCode DSA Solutions
 | [0100-same-tree](https://github.com/owais-core03/Leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/owais-core03/Leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/owais-core03/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/owais-core03/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0112-path-sum](https://github.com/owais-core03/Leetcode/tree/main/0112-path-sum/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -155,6 +157,7 @@ LeetCode DSA Solutions
 | [0100-same-tree](https://github.com/owais-core03/Leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/owais-core03/Leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/owais-core03/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/owais-core03/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0112-path-sum](https://github.com/owais-core03/Leetcode/tree/main/0112-path-sum/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -186,4 +189,12 @@ LeetCode DSA Solutions
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/owais-core03/Leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/owais-core03/Leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/owais-core03/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/owais-core03/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->
